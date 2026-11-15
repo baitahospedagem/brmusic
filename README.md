@@ -174,6 +174,13 @@ brmusic/
 - **Metadados em localStorage, blobs em IndexedDB** — o áudio não estoura a cota de 5 MB e continua disponível após reload (URLs de blob são recriadas no boot).
 - **Tailwind v4** com tokens de tema em `src/styles.css`; build ≈ 27 KB de CSS e ≈ 80 KB de JS (gzip).
 
+## Campo de Teste
+
+- [ ] README atualizado com o campo de teste
+- [ ] Build local funciona (npm run build)
+- [ ] Servidor de teste (npm run server)
+- [ ] Teste de deploy no PWA
+
 ---
 
 ## Limites conhecidos
@@ -183,11 +190,3 @@ brmusic/
 - Sem servidor no ar, o painel de configuração persiste no `localStorage` e o teste de conexão de API não consegue chamar o provedor real.
 - Os instaladores de Windows e macOS são compilados no CI (o macOS exige runner macOS); localmente, só o Linux é empacotável.
 - A síntese é procedural: não há modelo de áudio treinado por trás. Nada é pré-gravado.
-
----
-
-## Teste
-
-| Campo | Valor |
-|---|---|
-| Campo de teste | `valor-de-teste` |
